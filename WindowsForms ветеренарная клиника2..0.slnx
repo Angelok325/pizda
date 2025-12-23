@@ -1,0 +1,11 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="ARM64" />
+    <Platform Name="x64" />
+  </Configurations>
+  <Project Path="WindowsForms ветеренарная клиника/WindowsForms ветеренарная клиника/WindowsForms ветеренарная клиника.csproj" Id="e797c1fa-b522-47fb-8ee9-e7b749155563">
+    <Platform Solution="*|ARM64" Project="ARM64" />
+    <Platform Solution="*|x64" Project="x64" />
+  </Project>
+</Solution>
